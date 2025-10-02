@@ -1,4 +1,4 @@
-/* ====== Design Palette ====== */
+
 :root {
   --paper: oklch(7 0 0);
   --ink: color-mix(in oklab, var(--color) 5%, black);
@@ -8,7 +8,7 @@
   --container: 1280px;
 }
 
-/* ====== Base Elements ====== */
+
 body {
   background: var(--paper);
   color: var(--ink);
@@ -35,7 +35,7 @@ a:hover {
   transform: translateY(-5px);
 }
 
-/* ====== Site Layout ====== */
+
 header {
   padding: calc(var(--space) * 2);
   text-align: center;
@@ -57,7 +57,6 @@ footer {
   margin-top: auto;
 }
 
-/* ====== Articles Grid Layout ====== */
 main {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -68,7 +67,6 @@ main > *:first-child {
   grid-column: span 2;
 }
 
-/* ====== Article Layout ====== */
 article {
   border: var(--line);
   padding: calc(var(--space) * 2);
@@ -88,7 +86,6 @@ article p {
   flex: 1;
 }
 
-/* ====== Responsive Design ====== */
 @media (max-width: 768px) {
   main {
     grid-template-columns: 1fr;
