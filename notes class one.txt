@@ -1,0 +1,24 @@
+start with preparation
+then the second one is course materials on sunday
+lastely home work
+keep course planer up to date
+
+https://github.com/hackyourfuturebelgium/module-onboarding/issues
+
+preparation and homework 
+week 1 and 2 
+
+
+command line less user interface
+
+touch my.md
+mkdir  images 
+pwd
+cd 
+Markup language read more md cheatsheet  
+
+homework add issues to jalalkoro981
+use the git command line  
+
+https://github.com/BaselAdoum/Basel-Adoum-Spoon-Knife.git
+https://github.com/BaselAdoum/Basel-Adoum-Spoon-Knife.git
